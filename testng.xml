@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name="MySuite">
+    <test name="MyTest">
+        <!-- Change value to "chrome" or "firefox" -->
+        <parameter name="browser" value="firefox"/>  
+        <classes>
+            <class name="com.wipro.project.DemoBlaze"/>
+        </classes>
+    </test>
+</suite>
